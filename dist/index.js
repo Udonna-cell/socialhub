@@ -92,6 +92,7 @@ bot.start(async (ctx) => {
     else if (user.tiktokStatus === 'pending') {
         return ctx.reply('⏳ Your TikTok profile is currently under review by our admin team. Please hold tight!', Markup.removeKeyboard());
     }
+    await ctx.reply("Update 🎊");
     await ctx.replyWithPhoto({ source: image("onboarding2.png") }, { caption: '🚀 Welcome to SocialHub! Choose an action below.', ...userMenu });
 });
 registerUserHandlers(bot);
