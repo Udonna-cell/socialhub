@@ -105,7 +105,7 @@ bot.start(async (ctx) => {
     return ctx.reply('⏳ Your TikTok profile is currently under review by our admin team. Please hold tight!', Markup.removeKeyboard());
   }
 
-  await ctx.reply("Update 🎊")
+  await ctx.reply("Update 🎊 3.45")
   await ctx.replyWithPhoto({ source: image("onboarding2.png") }, { caption: '🚀 Welcome to SocialHub! Choose an action below.', ...userMenu });
 });
 
