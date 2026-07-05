@@ -1,6 +1,4 @@
-bot.zip
+*.zip
 node_modules/
 project.zip
-src
-tsconfig.json
 .env

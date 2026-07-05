@@ -4,12 +4,13 @@
   "description": "SocialHub Engine with Verified-Only Referral Credits",
   "main": "dist/index.js",
   "type": "module",
-  "scripts": {
+    "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
+    "zip": "zip -r core.zip . -x \"node_modules/*\" \"src/*\" \"tsconfig.json\" \"*.zip\"",
     "start": "node dist/index.js"
   },
-  "dependencies": {
+"dependencies": {
     "apify-client": "^2.23.4",
     "axios": "^1.18.1",
     "dotenv": "^16.4.5",
